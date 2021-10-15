@@ -1,7 +1,7 @@
-### Windows Enrollment
+# Windows Enrollment
 * Windows Autopilot (AADJ)
 * Windows Autopilot (HAADJ)
-### Apps
+# Apps
 * Intunewin
 * Apps deployment
-### Endpoint Security
+# Endpoint Security
